@@ -1,0 +1,1 @@
+MySQL Backup Service 2.1 · [README](https://github.com/omidx/mysql-backup-service/blob/main/README.md) · [Security policy](https://github.com/omidx/mysql-backup-service/blob/main/SECURITY.md) · Developed by [Omid Samir](https://www.OmidX.com)
